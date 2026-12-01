@@ -36,3 +36,10 @@ skywalking-java/
 
 # 临时目录
 # tmp
+
+# Python 教程代码
+.env
+.idea/
+__pycache__/
+*.pyc
+*.pyo
